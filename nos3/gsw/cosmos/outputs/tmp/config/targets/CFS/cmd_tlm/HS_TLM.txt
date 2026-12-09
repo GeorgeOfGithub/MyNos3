@@ -1,0 +1,90 @@
+TELEMETRY HS HS_HKPACKET LITTLE_ENDIAN "Housekeeping Packet Structure"
+  APPEND_ID_ITEM CCSDS_STREAMID 16 UINT 0x08AD "CCSDS Packet Identification" BIG_ENDIAN
+  APPEND_ITEM CCSDS_SEQUENCE 16 UINT "CCSDS Packet Sequence Control" BIG_ENDIAN
+  APPEND_ITEM CCSDS_LENGTH 16 UINT "CCSDS Packet Data Length" BIG_ENDIAN
+  APPEND_ITEM CCSDS_SECONDS 32 UINT "CCSDS Telemetry Secondary Header (seconds)" BIG_ENDIAN
+  APPEND_ITEM CCSDS_SUBSECS 16 UINT "CCSDS Telemetry Secondary Header (subseconds)" BIG_ENDIAN
+  APPEND_ITEM CCSDS_SPARE 32 UINT ""
+  APPEND_ITEM CMDCOUNT 8 UINT "HS Application Command Counter."
+  APPEND_ITEM CMDERRCOUNT 8 UINT "HS Application Command Error Counter."
+  APPEND_ITEM CURRENTAPPMONSTATE 8 UINT "Status of HS Critical Application Monitor."
+  APPEND_ITEM CURRENTEVENTMONSTATE 8 UINT "Status of HS Critical Events Monitor."
+  APPEND_ITEM CURRENTALIVENESSSTATE 8 UINT "Status of HS Aliveness Indicator."
+  APPEND_ITEM CURRENTCPUHOGSTATE 8 UINT "Status of HS Hogging Indicator."
+  APPEND_ITEM STATUSFLAGS 8 UINT "Internal HS Error States."
+  APPEND_ITEM SPAREBYTES 8 UINT "Alignment Spares."
+  APPEND_ITEM RESETSPERFORMED 16 UINT "HS Performed Processor Reset Count."
+  APPEND_ITEM MAXRESETS 16 UINT "HS Maximum Processor Reset Count."
+  APPEND_ITEM EVENTSMONITOREDCOUNT 32 UINT "Total count of Event Messages Monitored by the Critical Events Monitor."
+  APPEND_ITEM INVALIDEVENTMONCOUNT 32 UINT "Total count of Invalid Event Monitors Monitored by the Critical Events Monitor."
+  
+      APPEND_ITEM APPMONENABLES_1 32 UINT "Enable states of App Monitor Entries. byte 1"
+  
+  APPEND_ITEM MSGACTEXEC 32 UINT "Number of Software Bus Message Actions Executed."
+  APPEND_ITEM UTILCPUAVG 32 UINT "Current CPU Utilization Average."
+  APPEND_ITEM UTILCPUPEAK 32 UINT "Current CPU Utilization Peak."
+  
+      APPEND_ITEM EXECOUNTS_1 32 UINT "Execution Counters. byte 1"
+  
+      APPEND_ITEM EXECOUNTS_2 32 UINT "Execution Counters. byte 2"
+  
+      APPEND_ITEM EXECOUNTS_3 32 UINT "Execution Counters. byte 3"
+  
+      APPEND_ITEM EXECOUNTS_4 32 UINT "Execution Counters. byte 4"
+  
+      APPEND_ITEM EXECOUNTS_5 32 UINT "Execution Counters. byte 5"
+  
+      APPEND_ITEM EXECOUNTS_6 32 UINT "Execution Counters. byte 6"
+  
+      APPEND_ITEM EXECOUNTS_7 32 UINT "Execution Counters. byte 7"
+  
+      APPEND_ITEM EXECOUNTS_8 32 UINT "Execution Counters. byte 8"
+  
+      APPEND_ITEM EXECOUNTS_9 32 UINT "Execution Counters. byte 9"
+  
+      APPEND_ITEM EXECOUNTS_10 32 UINT "Execution Counters. byte 10"
+  
+      APPEND_ITEM EXECOUNTS_11 32 UINT "Execution Counters. byte 11"
+  
+      APPEND_ITEM EXECOUNTS_12 32 UINT "Execution Counters. byte 12"
+  
+      APPEND_ITEM EXECOUNTS_13 32 UINT "Execution Counters. byte 13"
+  
+      APPEND_ITEM EXECOUNTS_14 32 UINT "Execution Counters. byte 14"
+  
+      APPEND_ITEM EXECOUNTS_15 32 UINT "Execution Counters. byte 15"
+  
+      APPEND_ITEM EXECOUNTS_16 32 UINT "Execution Counters. byte 16"
+  
+      APPEND_ITEM EXECOUNTS_17 32 UINT "Execution Counters. byte 17"
+  
+      APPEND_ITEM EXECOUNTS_18 32 UINT "Execution Counters. byte 18"
+  
+      APPEND_ITEM EXECOUNTS_19 32 UINT "Execution Counters. byte 19"
+  
+      APPEND_ITEM EXECOUNTS_20 32 UINT "Execution Counters. byte 20"
+  
+      APPEND_ITEM EXECOUNTS_21 32 UINT "Execution Counters. byte 21"
+  
+      APPEND_ITEM EXECOUNTS_22 32 UINT "Execution Counters. byte 22"
+  
+      APPEND_ITEM EXECOUNTS_23 32 UINT "Execution Counters. byte 23"
+  
+      APPEND_ITEM EXECOUNTS_24 32 UINT "Execution Counters. byte 24"
+  
+      APPEND_ITEM EXECOUNTS_25 32 UINT "Execution Counters. byte 25"
+  
+      APPEND_ITEM EXECOUNTS_26 32 UINT "Execution Counters. byte 26"
+  
+      APPEND_ITEM EXECOUNTS_27 32 UINT "Execution Counters. byte 27"
+  
+      APPEND_ITEM EXECOUNTS_28 32 UINT "Execution Counters. byte 28"
+  
+      APPEND_ITEM EXECOUNTS_29 32 UINT "Execution Counters. byte 29"
+  
+      APPEND_ITEM EXECOUNTS_30 32 UINT "Execution Counters. byte 30"
+  
+      APPEND_ITEM EXECOUNTS_31 32 UINT "Execution Counters. byte 31"
+  
+      APPEND_ITEM EXECOUNTS_32 32 UINT "Execution Counters. byte 32"
+  

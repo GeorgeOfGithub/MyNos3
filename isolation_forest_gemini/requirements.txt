@@ -1,0 +1,8 @@
+# isolation_forest_gemini environment
+# Pinned to the EXACT same versions as isolation_forest_qwen for a fair A/B
+# comparison. Python 3.10.12 (devcontainer). Install with:
+#   ./venv/bin/pip install -r requirements.txt
+scikit-learn==1.7.2
+pandas==2.3.3
+numpy==2.2.6
+matplotlib==3.10.9

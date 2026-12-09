@@ -1,0 +1,7 @@
+#ifndef SAMPLE_TOPICIDS_H
+#define SAMPLE_TOPICIDS_H
+#define SAMPLE_CMD_TOPICID         0xFA
+#define SAMPLE_REQ_HK_TOPICID      0xFB
+#define SAMPLE_HK_TLM_TOPICID      0xFA
+#define SAMPLE_DEVICE_TLM_TOPICID  0xFB
+#endif

@@ -1,0 +1,70 @@
+{
+    "model": "IsolationForest",
+    "generated_utc": "2026-11-05T11:40:20.858803Z",
+    "libraries": {
+        "scikit-learn": "1.7.2",
+        "pandas": "2.3.3",
+        "numpy": "2.2.6"
+    },
+    "input_data": {
+        "file": "/workspaces/dtu-satellite-supply-chain-NOS3-Draco/features_pca_transformed.csv",
+        "n_observations": 10112,
+        "n_features": 16,
+        "feature_columns": [
+            "PC1",
+            "PC2",
+            "PC3",
+            "PC4",
+            "PC5",
+            "PC6",
+            "PC7",
+            "PC8",
+            "PC9",
+            "PC10",
+            "PC11",
+            "PC12",
+            "PC13",
+            "PC14",
+            "PC15",
+            "PC16"
+        ]
+    },
+    "hyperparameters": {
+        "n_estimators": 100,
+        "max_samples": 256,
+        "max_features": 1.0,
+        "random_state": 42,
+        "n_jobs": 1
+    },
+    "threshold": {
+        "convention": "tau_99",
+        "value": 0.6215335812835074,
+        "rule": "anomaly_score > 0.6215335812835074"
+    },
+    "performance": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1_score": 0.0,
+        "confusion_matrix": [
+            [
+                10011,
+                101
+            ],
+            [
+                0,
+                0
+            ]
+        ],
+        "flagged_observations": 101
+    },
+    "benchmarks": {
+        "training_latency_sec": 0.05433281300065573,
+        "inference_total_sec": 0.017619859000660654,
+        "inference_per_sample_ms": 0.0017424702334514095
+    },
+    "model_size": {
+        "n_trees": 100,
+        "total_nodes": 11170,
+        "pickled_bytes": 1045245
+    }
+}

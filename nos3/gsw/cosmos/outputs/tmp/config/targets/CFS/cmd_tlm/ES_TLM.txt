@@ -1,0 +1,319 @@
+TELEMETRY CFS CFE_ES_HKPACKET LITTLE_ENDIAN "Executive Services Housekeeping Packet"
+  APPEND_ID_ITEM CCSDS_STREAMID 16 UINT 0x0800 "CCSDS Packet Identification" BIG_ENDIAN
+  APPEND_ITEM CCSDS_SEQUENCE 16 UINT "CCSDS Packet Sequence Control" BIG_ENDIAN
+  APPEND_ITEM CCSDS_LENGTH 16 UINT "CCSDS Packet Data Length" BIG_ENDIAN
+  APPEND_ITEM CCSDS_SECONDS 32 UINT "CCSDS Telemetry Secondary Header (seconds)" BIG_ENDIAN
+  APPEND_ITEM CCSDS_SUBSECS 16 UINT "CCSDS Telemetry Secondary Header (subseconds)" BIG_ENDIAN
+  APPEND_ITEM CCSDS_SPARE 32 UINT ""
+  APPEND_ITEM CMDCOUNTER 8 UINT "The ES Application Command Counter."
+  APPEND_ITEM ERRCOUNTER 8 UINT "The ES Application Command Error Counter."
+
+  APPEND_ITEM CFECORECHECKSUM 16 UINT "Checksum of cFE Core Code."
+  APPEND_ITEM CFEMAJORVERSION 8 UINT "Major Version Number of cFE."
+  APPEND_ITEM CFEMINORVERSION 8 UINT "Minor Version Number of cFE."
+  APPEND_ITEM CFEREVISION 8 UINT "Sub-Minor Version Number of cFE."
+  APPEND_ITEM CFEMISSIONREVISION 8 UINT "Mission Version Number of cFE."
+
+  APPEND_ITEM OSALMAJORVERSION 8 UINT "OS Abstraction Layer Major Version Number."
+  APPEND_ITEM OSALMINORVERSION 8 UINT "OS Abstraction Layer Minor Version Number."
+  APPEND_ITEM OSALREVISION 8 UINT "OS Abstraction Layer Revision Number."
+  APPEND_ITEM OSALMISSIONREVISION 8 UINT "OS Abstraction Layer MissionRevision Number."
+
+  APPEND_ITEM PSP_MAJORVERSION 8 UINT "Platform Support Package Major Version Number."
+  APPEND_ITEM PSP_MINORVERSION 8 UINT "Platform Support Package Minor Version Number."
+  APPEND_ITEM PSP_REVISION 8 UINT "Platform Support Package Revision Number."
+  APPEND_ITEM PSP_MISSIONREVISION 8 UINT "Platform Support Package MissionRevision Number."
+
+  APPEND_ITEM SYSLOGBYTESUSED 64 UINT "Total number of bytes used in system log."
+  APPEND_ITEM SYSLOGSIZE 64 UINT "Total size of the system log."
+  APPEND_ITEM SYSLOGENTRIES 32 UINT "Number of entries in the system log."
+  APPEND_ITEM SYSLOGMODE 32 UINT "Write/Overwrite Mode."
+
+  APPEND_ITEM ERLOGINDEX 32 UINT "Current index of the ER Log (wraps around)."
+  APPEND_ITEM ERLOGENTRIES 32 UINT "Number of entries made in the ER Log since the power on."
+  APPEND_ITEM REGISTEREDCOREAPPS 32 UINT "Number of Applications registered with ES."
+  APPEND_ITEM REGISTEREDEXTERNALAPPS 32 UINT "Number of Applications registered with ES."
+  APPEND_ITEM REGISTEREDTASKS 32 UINT "Number of Tasks ( main AND child tasks ) registered with ES."
+  APPEND_ITEM REGISTEREDLIBS 32 UINT "Number of Libraries registered with ES."
+
+  APPEND_ITEM RESETTYPE 32 UINT "Reset type ( PROCESSOR or POWERON )."
+  APPEND_ITEM RESETSUBTYPE 32 UINT "Reset Sub Type."
+  APPEND_ITEM PROCESSORRESETS 32 UINT "Number of processor resets since last power on."
+  APPEND_ITEM MAXPROCESSORRESETS 32 UINT "Max processor resets before a power on is done."
+  APPEND_ITEM BOOTSOURCE 32 UINT "Boot source ( as provided from BSP )."
+
+  APPEND_ITEM PERFSTATE 32 UINT "Current state of Performance Analyzer."
+  APPEND_ITEM PERFMODE 32 UINT "Current mode of Performance Analyzer."
+  APPEND_ITEM PERFTRIGGERCOUNT 32 UINT "Number of Times Perfomance Analyzer has Triggered."
+  
+      APPEND_ITEM PERFFILTERMASK_1 32 UINT "Current Setting of Performance Analyzer Filter 1 Masks."
+  
+      APPEND_ITEM PERFFILTERMASK_2 32 UINT "Current Setting of Performance Analyzer Filter 2 Masks."
+  
+      APPEND_ITEM PERFFILTERMASK_3 32 UINT "Current Setting of Performance Analyzer Filter 3 Masks."
+  
+      APPEND_ITEM PERFFILTERMASK_4 32 UINT "Current Setting of Performance Analyzer Filter 4 Masks."
+  
+  
+      APPEND_ITEM PERFTRIGGERMASK_1 32 UINT "Current Setting of Performance Analyzer Trigger 1 Masks."
+  
+      APPEND_ITEM PERFTRIGGERMASK_2 32 UINT "Current Setting of Performance Analyzer Trigger 2 Masks."
+  
+      APPEND_ITEM PERFTRIGGERMASK_3 32 UINT "Current Setting of Performance Analyzer Trigger 3 Masks."
+  
+      APPEND_ITEM PERFTRIGGERMASK_4 32 UINT "Current Setting of Performance Analyzer Trigger 4 Masks."
+  
+  APPEND_ITEM PERFDATASTART 32 UINT "Identifies First Stored Entry in Performance Analyzer Log."
+  APPEND_ITEM PERFDATAEND 32 UINT "Identifies Last Stored Entry in Performance Analyzer Log."
+  APPEND_ITEM PERFDATACOUNT 32 UINT "Number of Entries Put Into the Performance Analyzer Log."
+  APPEND_ITEM PERFDATATOWRITE 32 UINT "Number of Performance Analyzer Log Entries Left to be Written to Log Dump File."
+  APPEND_ITEM HEAPBYTESFREE 64 UINT "Number of free bytes remaining in the OS heap."
+  APPEND_ITEM HEAPBLOCKSFREE 64 UINT "Number of free blocks remaining in the OS heap."
+  APPEND_ITEM HEAPMAXBLOCKSIZE 64 UINT "Number of bytes in the largest free block."
+
+TELEMETRY CFS CFE_ES_ONEAPPTLM LITTLE_ENDIAN "Single Application Information Packet"
+  APPEND_ID_ITEM CCSDS_STREAMID 16 UINT 0x080B "CCSDS Packet Identification" BIG_ENDIAN
+  APPEND_ITEM CCSDS_SEQUENCE 16 UINT "CCSDS Packet Sequence Control" BIG_ENDIAN
+  APPEND_ITEM CCSDS_LENGTH 16 UINT "CCSDS Packet Data Length" BIG_ENDIAN
+  APPEND_ITEM CCSDS_SECONDS 32 UINT "CCSDS Telemetry Secondary Header (seconds)"
+  APPEND_ITEM CCSDS_SUBSECS 16 UINT "CCSDS Telemetry Secondary Header (subseconds)"
+  APPEND_ITEM CCSDS_SPARE 32 UINT ""
+  APPEND_ITEM APPINFO_APPID 32 UINT "Application ID for this Application. (Parent: For more information, see CFE_ES_AppInfo_t.)"
+  APPEND_ITEM APPINFO_TYPE 32 UINT "The type of App: CORE or EXTERNAL. (Parent: For more information, see CFE_ES_AppInfo_t.)"
+  APPEND_ITEM APPINFO_NAME 160 STRING "The Registered Name of the Application. (Parent: For more information, see CFE_ES_AppInfo_t.)"
+  APPEND_ITEM APPINFO_ENTRYPOINT 160 STRING "The Entry Point label for the Application. (Parent: For more information, see CFE_ES_AppInfo_t.)"
+  APPEND_ITEM APPINFO_FILENAME 512 STRING "The Filename of the file containing the Application. (Parent: For more information, see CFE_ES_AppInfo_t.)"
+  APPEND_ITEM APPINFO_STACKSIZE 32 UINT "The Stack Size of the Application. (Parent: For more information, see CFE_ES_AppInfo_t.)"
+  APPEND_ITEM APPINFO_MODULEID 32 UINT "The ID of the Loadable Module for the Application. (Parent: For more information, see CFE_ES_AppInfo_t.)"
+  APPEND_ITEM APPINFO_ADDRESSESAREVALID 32 UINT "Indicates that the Code, Data, and BSS addresses/sizes are valid. (Parent: For more information, see CFE_ES_AppInfo_t.)"
+  APPEND_ITEM APPINFO_CODEADDRESS 32 UINT "The Address of the Application Code Segment. (Parent: For more information, see CFE_ES_AppInfo_t.)"
+  APPEND_ITEM APPINFO_CODESIZE 32 UINT "The Code Size of the Application. (Parent: For more information, see CFE_ES_AppInfo_t.)"
+  APPEND_ITEM APPINFO_DATAADDRESS 32 UINT "The Address of the Application Data Segment. (Parent: For more information, see CFE_ES_AppInfo_t.)"
+  APPEND_ITEM APPINFO_DATASIZE 32 UINT "The Data Size of the Application. (Parent: For more information, see CFE_ES_AppInfo_t.)"
+  APPEND_ITEM APPINFO_BSSADDRESS 32 UINT "The Address of the Application BSS Segment. (Parent: For more information, see CFE_ES_AppInfo_t.)"
+  APPEND_ITEM APPINFO_BSSSIZE 32 UINT "The BSS Size of the Application. (Parent: For more information, see CFE_ES_AppInfo_t.)"
+  APPEND_ITEM APPINFO_STARTADDRESS 32 UINT "The Start Address of the Application. (Parent: For more information, see CFE_ES_AppInfo_t.)"
+  APPEND_ITEM APPINFO_EXCEPTIONACTION 16 UINT "What should occur if Application has an exception (Restart Application OR Restart Processor). (Parent: For more information, see CFE_ES_AppInfo_t.)"
+  APPEND_ITEM APPINFO_PRIORITY 16 UINT "The Priority of the Application. (Parent: For more information, see CFE_ES_AppInfo_t.)"
+  APPEND_ITEM APPINFO_MAINTASKID 32 UINT "The Application's Main Task ID. (Parent: For more information, see CFE_ES_AppInfo_t.)"
+  APPEND_ITEM APPINFO_EXECUTIONCOUNTER 32 UINT "The Application's Main Task Execution Counter. (Parent: For more information, see CFE_ES_AppInfo_t.)"
+  APPEND_ITEM APPINFO_MAINTASKNAME 160 STRING "The Application's Main Task ID. (Parent: For more information, see CFE_ES_AppInfo_t.)"
+  APPEND_ITEM APPINFO_NUMOFCHILDTASKS 32 UINT "Number of Child tasks for an App. (Parent: For more information, see CFE_ES_AppInfo_t.)"
+
+TELEMETRY CFS CFE_ES_POOLSTATSTLM LITTLE_ENDIAN "Memory Pool Statistics Packet"
+  APPEND_ID_ITEM CCSDS_STREAMID 16 UINT 0x0810 "CCSDS Packet Identification" BIG_ENDIAN
+  APPEND_ITEM CCSDS_SEQUENCE 16 UINT "CCSDS Packet Sequence Control" BIG_ENDIAN
+  APPEND_ITEM CCSDS_LENGTH 16 UINT "CCSDS Packet Data Length" BIG_ENDIAN
+  APPEND_ITEM CCSDS_SECONDS 32 UINT "CCSDS Telemetry Secondary Header (seconds)" BIG_ENDIAN
+  APPEND_ITEM CCSDS_SUBSECS 16 UINT "CCSDS Telemetry Secondary Header (subseconds)" BIG_ENDIAN
+  APPEND_ITEM CCSDS_SPARE 32 UINT ""
+  APPEND_ITEM POOLHANDLE 32 UINT "Handle of memory pool whose stats are being telemetered."
+  APPEND_ITEM POOLSTATS_POOLSIZE 32 UINT "Size of Memory Pool (in bytes). (Parent: For more info, see CFE_ES_MemPoolStats_t.)"
+  APPEND_ITEM POOLSTATS_NUMBLOCKSREQUESTED 32 UINT "Number of times a memory block has been allocated. (Parent: For more info, see CFE_ES_MemPoolStats_t.)"
+  APPEND_ITEM POOLSTATS_CHECKERRCTR 32 UINT "Number of errors detected when freeing a memory block. (Parent: For more info, see CFE_ES_MemPoolStats_t.)"
+  APPEND_ITEM POOLSTATS_NUMFREEBYTES 32 UINT "Number of bytes never allocated to a block. (Parent: For more info, see CFE_ES_MemPoolStats_t.)"
+  
+      APPEND_ITEM BLOCKSTATS_1_SIZE        32 UINT ""
+      APPEND_ITEM BLOCKSTATS_1_NUM_CREATED 32 UINT ""
+      APPEND_ITEM BLOCKSTATS_1_NUM_FREE    32 UINT ""
+  
+      APPEND_ITEM BLOCKSTATS_2_SIZE        32 UINT ""
+      APPEND_ITEM BLOCKSTATS_2_NUM_CREATED 32 UINT ""
+      APPEND_ITEM BLOCKSTATS_2_NUM_FREE    32 UINT ""
+  
+      APPEND_ITEM BLOCKSTATS_3_SIZE        32 UINT ""
+      APPEND_ITEM BLOCKSTATS_3_NUM_CREATED 32 UINT ""
+      APPEND_ITEM BLOCKSTATS_3_NUM_FREE    32 UINT ""
+  
+      APPEND_ITEM BLOCKSTATS_4_SIZE        32 UINT ""
+      APPEND_ITEM BLOCKSTATS_4_NUM_CREATED 32 UINT ""
+      APPEND_ITEM BLOCKSTATS_4_NUM_FREE    32 UINT ""
+  
+      APPEND_ITEM BLOCKSTATS_5_SIZE        32 UINT ""
+      APPEND_ITEM BLOCKSTATS_5_NUM_CREATED 32 UINT ""
+      APPEND_ITEM BLOCKSTATS_5_NUM_FREE    32 UINT ""
+  
+      APPEND_ITEM BLOCKSTATS_6_SIZE        32 UINT ""
+      APPEND_ITEM BLOCKSTATS_6_NUM_CREATED 32 UINT ""
+      APPEND_ITEM BLOCKSTATS_6_NUM_FREE    32 UINT ""
+  
+      APPEND_ITEM BLOCKSTATS_7_SIZE        32 UINT ""
+      APPEND_ITEM BLOCKSTATS_7_NUM_CREATED 32 UINT ""
+      APPEND_ITEM BLOCKSTATS_7_NUM_FREE    32 UINT ""
+  
+      APPEND_ITEM BLOCKSTATS_8_SIZE        32 UINT ""
+      APPEND_ITEM BLOCKSTATS_8_NUM_CREATED 32 UINT ""
+      APPEND_ITEM BLOCKSTATS_8_NUM_FREE    32 UINT ""
+  
+      APPEND_ITEM BLOCKSTATS_9_SIZE        32 UINT ""
+      APPEND_ITEM BLOCKSTATS_9_NUM_CREATED 32 UINT ""
+      APPEND_ITEM BLOCKSTATS_9_NUM_FREE    32 UINT ""
+  
+      APPEND_ITEM BLOCKSTATS_10_SIZE        32 UINT ""
+      APPEND_ITEM BLOCKSTATS_10_NUM_CREATED 32 UINT ""
+      APPEND_ITEM BLOCKSTATS_10_NUM_FREE    32 UINT ""
+  
+      APPEND_ITEM BLOCKSTATS_11_SIZE        32 UINT ""
+      APPEND_ITEM BLOCKSTATS_11_NUM_CREATED 32 UINT ""
+      APPEND_ITEM BLOCKSTATS_11_NUM_FREE    32 UINT ""
+  
+      APPEND_ITEM BLOCKSTATS_12_SIZE        32 UINT ""
+      APPEND_ITEM BLOCKSTATS_12_NUM_CREATED 32 UINT ""
+      APPEND_ITEM BLOCKSTATS_12_NUM_FREE    32 UINT ""
+  
+      APPEND_ITEM BLOCKSTATS_13_SIZE        32 UINT ""
+      APPEND_ITEM BLOCKSTATS_13_NUM_CREATED 32 UINT ""
+      APPEND_ITEM BLOCKSTATS_13_NUM_FREE    32 UINT ""
+  
+      APPEND_ITEM BLOCKSTATS_14_SIZE        32 UINT ""
+      APPEND_ITEM BLOCKSTATS_14_NUM_CREATED 32 UINT ""
+      APPEND_ITEM BLOCKSTATS_14_NUM_FREE    32 UINT ""
+  
+      APPEND_ITEM BLOCKSTATS_15_SIZE        32 UINT ""
+      APPEND_ITEM BLOCKSTATS_15_NUM_CREATED 32 UINT ""
+      APPEND_ITEM BLOCKSTATS_15_NUM_FREE    32 UINT ""
+  
+      APPEND_ITEM BLOCKSTATS_16_SIZE        32 UINT ""
+      APPEND_ITEM BLOCKSTATS_16_NUM_CREATED 32 UINT ""
+      APPEND_ITEM BLOCKSTATS_16_NUM_FREE    32 UINT ""
+  
+      APPEND_ITEM BLOCKSTATS_17_SIZE        32 UINT ""
+      APPEND_ITEM BLOCKSTATS_17_NUM_CREATED 32 UINT ""
+      APPEND_ITEM BLOCKSTATS_17_NUM_FREE    32 UINT ""
+  
+
+TELEMETRY CFS CFE_ES_SHELLPACKET LITTLE_ENDIAN "OS Shell Output Packet"
+  APPEND_ID_ITEM CCSDS_STREAMID 16 UINT 0x080F "CCSDS Packet Identification" BIG_ENDIAN
+  APPEND_ITEM CCSDS_SEQUENCE 16 UINT "CCSDS Packet Sequence Control" BIG_ENDIAN
+  APPEND_ITEM CCSDS_LENGTH 16 UINT "CCSDS Packet Data Length" BIG_ENDIAN
+  APPEND_ITEM CCSDS_SECONDS 32 UINT "CCSDS Telemetry Secondary Header (seconds)" BIG_ENDIAN
+  APPEND_ITEM CCSDS_SUBSECS 16 UINT "CCSDS Telemetry Secondary Header (subseconds)" BIG_ENDIAN
+  
+      APPEND_ITEM SHELLOUTPUT_1 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 1"
+  
+      APPEND_ITEM SHELLOUTPUT_2 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 2"
+  
+      APPEND_ITEM SHELLOUTPUT_3 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 3"
+  
+      APPEND_ITEM SHELLOUTPUT_4 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 4"
+  
+      APPEND_ITEM SHELLOUTPUT_5 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 5"
+  
+      APPEND_ITEM SHELLOUTPUT_6 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 6"
+  
+      APPEND_ITEM SHELLOUTPUT_7 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 7"
+  
+      APPEND_ITEM SHELLOUTPUT_8 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 8"
+  
+      APPEND_ITEM SHELLOUTPUT_9 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 9"
+  
+      APPEND_ITEM SHELLOUTPUT_10 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 10"
+  
+      APPEND_ITEM SHELLOUTPUT_11 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 11"
+  
+      APPEND_ITEM SHELLOUTPUT_12 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 12"
+  
+      APPEND_ITEM SHELLOUTPUT_13 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 13"
+  
+      APPEND_ITEM SHELLOUTPUT_14 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 14"
+  
+      APPEND_ITEM SHELLOUTPUT_15 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 15"
+  
+      APPEND_ITEM SHELLOUTPUT_16 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 16"
+  
+      APPEND_ITEM SHELLOUTPUT_17 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 17"
+  
+      APPEND_ITEM SHELLOUTPUT_18 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 18"
+  
+      APPEND_ITEM SHELLOUTPUT_19 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 19"
+  
+      APPEND_ITEM SHELLOUTPUT_20 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 20"
+  
+      APPEND_ITEM SHELLOUTPUT_21 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 21"
+  
+      APPEND_ITEM SHELLOUTPUT_22 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 22"
+  
+      APPEND_ITEM SHELLOUTPUT_23 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 23"
+  
+      APPEND_ITEM SHELLOUTPUT_24 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 24"
+  
+      APPEND_ITEM SHELLOUTPUT_25 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 25"
+  
+      APPEND_ITEM SHELLOUTPUT_26 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 26"
+  
+      APPEND_ITEM SHELLOUTPUT_27 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 27"
+  
+      APPEND_ITEM SHELLOUTPUT_28 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 28"
+  
+      APPEND_ITEM SHELLOUTPUT_29 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 29"
+  
+      APPEND_ITEM SHELLOUTPUT_30 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 30"
+  
+      APPEND_ITEM SHELLOUTPUT_31 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 31"
+  
+      APPEND_ITEM SHELLOUTPUT_32 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 32"
+  
+      APPEND_ITEM SHELLOUTPUT_33 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 33"
+  
+      APPEND_ITEM SHELLOUTPUT_34 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 34"
+  
+      APPEND_ITEM SHELLOUTPUT_35 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 35"
+  
+      APPEND_ITEM SHELLOUTPUT_36 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 36"
+  
+      APPEND_ITEM SHELLOUTPUT_37 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 37"
+  
+      APPEND_ITEM SHELLOUTPUT_38 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 38"
+  
+      APPEND_ITEM SHELLOUTPUT_39 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 39"
+  
+      APPEND_ITEM SHELLOUTPUT_40 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 40"
+  
+      APPEND_ITEM SHELLOUTPUT_41 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 41"
+  
+      APPEND_ITEM SHELLOUTPUT_42 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 42"
+  
+      APPEND_ITEM SHELLOUTPUT_43 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 43"
+  
+      APPEND_ITEM SHELLOUTPUT_44 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 44"
+  
+      APPEND_ITEM SHELLOUTPUT_45 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 45"
+  
+      APPEND_ITEM SHELLOUTPUT_46 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 46"
+  
+      APPEND_ITEM SHELLOUTPUT_47 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 47"
+  
+      APPEND_ITEM SHELLOUTPUT_48 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 48"
+  
+      APPEND_ITEM SHELLOUTPUT_49 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 49"
+  
+      APPEND_ITEM SHELLOUTPUT_50 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 50"
+  
+      APPEND_ITEM SHELLOUTPUT_51 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 51"
+  
+      APPEND_ITEM SHELLOUTPUT_52 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 52"
+  
+      APPEND_ITEM SHELLOUTPUT_53 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 53"
+  
+      APPEND_ITEM SHELLOUTPUT_54 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 54"
+  
+      APPEND_ITEM SHELLOUTPUT_55 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 55"
+  
+      APPEND_ITEM SHELLOUTPUT_56 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 56"
+  
+      APPEND_ITEM SHELLOUTPUT_57 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 57"
+  
+      APPEND_ITEM SHELLOUTPUT_58 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 58"
+  
+      APPEND_ITEM SHELLOUTPUT_59 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 59"
+  
+      APPEND_ITEM SHELLOUTPUT_60 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 60"
+  
+      APPEND_ITEM SHELLOUTPUT_61 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 61"
+  
+      APPEND_ITEM SHELLOUTPUT_62 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 62"
+  
+      APPEND_ITEM SHELLOUTPUT_63 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 63"
+  
+      APPEND_ITEM SHELLOUTPUT_64 8 UINT "ASCII text string containing output from OS Shell that was received in response to an OS Shell Command. byte 64"
+  

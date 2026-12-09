@@ -1,0 +1,5485 @@
+TELEMETRY LC LC_HKPACKET LITTLE_ENDIAN "Housekeeping Packet Structure"
+  APPEND_ID_ITEM CCSDS_STREAMID 16 UINT 0x08A7 "CCSDS Packet Identification" BIG_ENDIAN
+  APPEND_ITEM CCSDS_SEQUENCE 16 UINT "CCSDS Packet Sequence Control" BIG_ENDIAN
+  APPEND_ITEM CCSDS_LENGTH 16 UINT "CCSDS Packet Data Length" BIG_ENDIAN
+  APPEND_ITEM CCSDS_SECONDS 32 UINT "CCSDS Telemetry Secondary Header (seconds)" BIG_ENDIAN
+  APPEND_ITEM CCSDS_SUBSECS 16 UINT "CCSDS Telemetry Secondary Header (subseconds)" BIG_ENDIAN
+  APPEND_ITEM CCSDS_SPARE 32 UINT ""
+  APPEND_ITEM CMDCOUNT 8 UINT "LC Application Command Counter."
+  APPEND_ITEM CMDERRCOUNT 8 UINT "LC Application Command Error Counter."
+  APPEND_ITEM CURRENTLCSTATE 8 UINT "Current LC application operating state."
+    STATE ACTIVE   1
+    STATE PASSIVE  2
+    STATE DISABLED 3
+    STATE FROM_CDS 4
+  APPEND_ITEM PAD8 8 UINT ""
+  
+    
+      APPEND_ITEM WPRESULTS_3 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_2 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_1 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_0 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+  
+    
+      APPEND_ITEM WPRESULTS_7 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_6 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_5 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_4 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+  
+    
+      APPEND_ITEM WPRESULTS_11 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_10 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_9 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_8 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+  
+    
+      APPEND_ITEM WPRESULTS_15 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_14 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_13 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_12 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+  
+    
+      APPEND_ITEM WPRESULTS_19 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_18 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_17 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_16 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+  
+    
+      APPEND_ITEM WPRESULTS_23 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_22 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_21 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_20 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+  
+    
+      APPEND_ITEM WPRESULTS_27 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_26 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_25 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_24 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+  
+    
+      APPEND_ITEM WPRESULTS_31 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_30 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_29 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_28 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+  
+    
+      APPEND_ITEM WPRESULTS_35 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_34 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_33 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_32 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+  
+    
+      APPEND_ITEM WPRESULTS_39 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_38 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_37 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_36 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+  
+    
+      APPEND_ITEM WPRESULTS_43 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_42 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_41 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_40 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+  
+    
+      APPEND_ITEM WPRESULTS_47 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_46 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_45 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_44 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+  
+    
+      APPEND_ITEM WPRESULTS_51 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_50 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_49 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_48 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+  
+    
+      APPEND_ITEM WPRESULTS_55 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_54 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_53 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_52 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+  
+    
+      APPEND_ITEM WPRESULTS_59 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_58 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_57 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_56 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+  
+    
+      APPEND_ITEM WPRESULTS_63 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_62 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_61 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_60 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+  
+    
+      APPEND_ITEM WPRESULTS_67 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_66 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_65 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_64 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+  
+    
+      APPEND_ITEM WPRESULTS_71 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_70 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_69 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_68 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+  
+    
+      APPEND_ITEM WPRESULTS_75 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_74 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_73 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_72 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+  
+    
+      APPEND_ITEM WPRESULTS_79 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_78 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_77 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_76 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+  
+    
+      APPEND_ITEM WPRESULTS_83 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_82 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_81 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_80 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+  
+    
+      APPEND_ITEM WPRESULTS_87 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_86 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_85 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_84 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+  
+    
+      APPEND_ITEM WPRESULTS_91 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_90 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_89 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_88 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+  
+    
+      APPEND_ITEM WPRESULTS_95 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_94 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_93 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_92 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+  
+    
+      APPEND_ITEM WPRESULTS_99 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_98 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_97 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_96 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+  
+    
+      APPEND_ITEM WPRESULTS_103 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_102 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_101 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_100 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+  
+    
+      APPEND_ITEM WPRESULTS_107 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_106 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_105 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_104 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+  
+    
+      APPEND_ITEM WPRESULTS_111 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_110 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_109 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_108 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+  
+    
+      APPEND_ITEM WPRESULTS_115 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_114 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_113 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_112 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+  
+    
+      APPEND_ITEM WPRESULTS_119 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_118 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_117 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_116 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+  
+    
+      APPEND_ITEM WPRESULTS_123 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_122 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_121 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_120 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+  
+    
+      APPEND_ITEM WPRESULTS_127 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_126 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_125 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_124 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+  
+    
+      APPEND_ITEM WPRESULTS_131 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_130 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_129 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_128 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+  
+    
+      APPEND_ITEM WPRESULTS_135 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_134 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_133 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_132 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+  
+    
+      APPEND_ITEM WPRESULTS_139 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_138 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_137 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_136 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+  
+    
+      APPEND_ITEM WPRESULTS_143 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_142 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_141 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_140 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+  
+    
+      APPEND_ITEM WPRESULTS_147 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_146 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_145 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_144 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+  
+    
+      APPEND_ITEM WPRESULTS_151 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_150 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_149 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_148 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+  
+    
+      APPEND_ITEM WPRESULTS_155 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_154 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_153 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_152 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+  
+    
+      APPEND_ITEM WPRESULTS_159 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_158 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_157 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_156 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+  
+    
+      APPEND_ITEM WPRESULTS_163 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_162 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_161 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_160 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+  
+    
+      APPEND_ITEM WPRESULTS_167 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_166 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_165 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_164 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+  
+    
+      APPEND_ITEM WPRESULTS_171 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_170 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_169 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_168 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+  
+    
+      APPEND_ITEM WPRESULTS_175 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_174 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_173 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+      APPEND_ITEM WPRESULTS_172 2 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+        STATE STALE 3
+        STATE FALSE 0
+        STATE TRUE  1
+        STATE ERROR 2
+    
+  
+
+  
+    
+      APPEND_ITEM APRESULTS_1 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 0"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_0 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 0"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_3 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 1"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_2 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 1"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_5 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 2"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_4 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 2"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_7 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 3"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_6 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 3"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_9 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 4"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_8 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 4"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_11 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 5"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_10 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 5"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_13 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 6"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_12 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 6"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_15 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 7"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_14 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 7"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_17 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 8"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_16 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 8"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_19 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 9"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_18 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 9"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_21 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 10"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_20 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 10"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_23 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 11"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_22 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 11"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_25 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 12"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_24 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 12"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_27 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 13"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_26 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 13"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_29 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 14"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_28 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 14"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_31 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 15"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_30 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 15"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_33 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 16"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_32 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 16"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_35 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 17"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_34 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 17"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_37 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 18"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_36 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 18"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_39 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 19"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_38 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 19"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_41 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 20"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_40 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 20"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_43 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 21"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_42 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 21"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_45 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 22"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_44 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 22"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_47 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 23"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_46 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 23"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_49 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 24"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_48 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 24"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_51 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 25"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_50 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 25"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_53 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 26"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_52 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 26"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_55 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 27"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_54 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 27"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_57 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 28"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_56 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 28"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_59 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 29"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_58 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 29"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_61 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 30"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_60 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 30"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_63 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 31"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_62 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 31"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_65 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 32"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_64 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 32"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_67 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 33"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_66 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 33"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_69 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 34"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_68 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 34"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_71 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 35"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_70 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 35"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_73 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 36"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_72 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 36"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_75 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 37"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_74 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 37"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_77 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 38"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_76 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 38"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_79 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 39"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_78 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 39"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_81 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 40"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_80 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 40"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_83 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 41"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_82 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 41"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_85 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 42"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_84 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 42"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_87 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 43"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_86 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 43"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_89 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 44"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_88 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 44"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_91 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 45"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_90 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 45"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_93 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 46"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_92 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 46"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_95 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 47"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_94 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 47"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_97 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 48"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_96 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 48"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_99 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 49"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_98 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 49"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_101 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 50"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_100 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 50"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_103 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 51"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_102 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 51"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_105 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 52"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_104 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 52"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_107 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 53"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_106 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 53"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_109 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 54"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_108 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 54"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_111 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 55"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_110 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 55"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_113 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 56"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_112 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 56"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_115 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 57"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_114 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 57"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_117 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 58"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_116 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 58"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_119 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 59"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_118 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 59"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_121 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 60"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_120 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 60"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_123 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 61"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_122 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 61"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_125 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 62"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_124 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 62"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_127 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 63"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_126 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 63"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_129 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 64"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_128 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 64"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_131 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 65"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_130 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 65"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_133 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 66"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_132 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 66"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_135 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 67"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_134 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 67"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_137 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 68"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_136 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 68"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_139 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 69"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_138 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 69"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_141 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 70"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_140 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 70"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_143 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 71"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_142 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 71"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_145 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 72"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_144 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 72"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_147 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 73"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_146 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 73"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_149 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 74"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_148 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 74"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_151 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 75"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_150 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 75"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_153 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 76"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_152 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 76"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_155 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 77"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_154 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 77"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_157 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 78"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_156 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 78"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_159 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 79"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_158 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 79"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_161 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 80"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_160 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 80"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_163 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 81"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_162 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 81"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_165 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 82"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_164 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 82"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_167 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 83"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_166 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 83"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_169 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 84"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_168 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 84"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_171 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 85"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_170 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 85"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_173 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 86"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_172 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 86"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+    
+      APPEND_ITEM APRESULTS_175 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 87"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+      APPEND_ITEM APRESULTS_174 4 UINT "Packed actionpoint results data, 4 bits per actionpoint. byte 87"
+        STATE NOT_USED_PASS 0
+        STATE NOT_USED_FAIL 1
+        STATE NOT_USED_ERROR 2
+        STATE NOT_USED_STALE 3
+        STATE ACTIVE_PASS 4
+        STATE ACTIVE_FAIL 5
+        STATE ACTIVE_ERROR 6
+        STATE ACTIVE_STALE 7
+        STATE PASSIVE_PASS 8
+        STATE PASSIVE_FAIL 9
+        STATE PASSIVE_ERROR 10
+        STATE PASSIVE_STALE 11
+        STATE DISABLED_PASS 12
+        STATE DISABLED_FAIL 13
+        STATE DISABLED_ERROR 14
+        STATE DISABLED_STALE 15
+    
+  
+
+  #
+  #APPEND_ITEM WPRESULTS_0 8 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+  #ITEM           WP_0 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_0' 0
+  #ITEM           WP_1 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_1' 2
+  #ITEM           WP_2 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_2' 4
+  #ITEM           WP_3 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_3' 6
+  #
+  #APPEND_ITEM WPRESULTS_1 8 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+  #ITEM           WP_4 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_4' 0
+  #ITEM           WP_5 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_5' 2
+  #ITEM           WP_6 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_6' 4
+  #ITEM           WP_7 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_7' 6
+  #
+  #APPEND_ITEM WPRESULTS_2 8 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+  #ITEM           WP_8 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_8' 0
+  #ITEM           WP_9 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_9' 2
+  #ITEM           WP_10 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_10' 4
+  #ITEM           WP_11 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_11' 6
+  #
+  #APPEND_ITEM WPRESULTS_3 8 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+  #ITEM           WP_12 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_12' 0
+  #ITEM           WP_13 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_13' 2
+  #ITEM           WP_14 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_14' 4
+  #ITEM           WP_15 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_15' 6
+  #
+  #APPEND_ITEM WPRESULTS_4 8 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+  #ITEM           WP_16 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_16' 0
+  #ITEM           WP_17 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_17' 2
+  #ITEM           WP_18 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_18' 4
+  #ITEM           WP_19 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_19' 6
+  #
+  #APPEND_ITEM WPRESULTS_5 8 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+  #ITEM           WP_20 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_20' 0
+  #ITEM           WP_21 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_21' 2
+  #ITEM           WP_22 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_22' 4
+  #ITEM           WP_23 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_23' 6
+  #
+  #APPEND_ITEM WPRESULTS_6 8 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+  #ITEM           WP_24 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_24' 0
+  #ITEM           WP_25 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_25' 2
+  #ITEM           WP_26 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_26' 4
+  #ITEM           WP_27 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_27' 6
+  #
+  #APPEND_ITEM WPRESULTS_7 8 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+  #ITEM           WP_28 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_28' 0
+  #ITEM           WP_29 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_29' 2
+  #ITEM           WP_30 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_30' 4
+  #ITEM           WP_31 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_31' 6
+  #
+  #APPEND_ITEM WPRESULTS_8 8 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+  #ITEM           WP_32 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_32' 0
+  #ITEM           WP_33 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_33' 2
+  #ITEM           WP_34 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_34' 4
+  #ITEM           WP_35 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_35' 6
+  #
+  #APPEND_ITEM WPRESULTS_9 8 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+  #ITEM           WP_36 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_36' 0
+  #ITEM           WP_37 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_37' 2
+  #ITEM           WP_38 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_38' 4
+  #ITEM           WP_39 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_39' 6
+  #
+  #APPEND_ITEM WPRESULTS_10 8 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+  #ITEM           WP_40 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_40' 0
+  #ITEM           WP_41 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_41' 2
+  #ITEM           WP_42 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_42' 4
+  #ITEM           WP_43 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_43' 6
+  #
+  #APPEND_ITEM WPRESULTS_11 8 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+  #ITEM           WP_44 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_44' 0
+  #ITEM           WP_45 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_45' 2
+  #ITEM           WP_46 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_46' 4
+  #ITEM           WP_47 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_47' 6
+  #
+  #APPEND_ITEM WPRESULTS_12 8 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+  #ITEM           WP_48 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_48' 0
+  #ITEM           WP_49 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_49' 2
+  #ITEM           WP_50 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_50' 4
+  #ITEM           WP_51 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_51' 6
+  #
+  #APPEND_ITEM WPRESULTS_13 8 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+  #ITEM           WP_52 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_52' 0
+  #ITEM           WP_53 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_53' 2
+  #ITEM           WP_54 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_54' 4
+  #ITEM           WP_55 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_55' 6
+  #
+  #APPEND_ITEM WPRESULTS_14 8 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+  #ITEM           WP_56 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_56' 0
+  #ITEM           WP_57 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_57' 2
+  #ITEM           WP_58 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_58' 4
+  #ITEM           WP_59 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_59' 6
+  #
+  #APPEND_ITEM WPRESULTS_15 8 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+  #ITEM           WP_60 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_60' 0
+  #ITEM           WP_61 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_61' 2
+  #ITEM           WP_62 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_62' 4
+  #ITEM           WP_63 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_63' 6
+  #
+  #APPEND_ITEM WPRESULTS_16 8 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+  #ITEM           WP_64 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_64' 0
+  #ITEM           WP_65 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_65' 2
+  #ITEM           WP_66 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_66' 4
+  #ITEM           WP_67 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_67' 6
+  #
+  #APPEND_ITEM WPRESULTS_17 8 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+  #ITEM           WP_68 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_68' 0
+  #ITEM           WP_69 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_69' 2
+  #ITEM           WP_70 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_70' 4
+  #ITEM           WP_71 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_71' 6
+  #
+  #APPEND_ITEM WPRESULTS_18 8 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+  #ITEM           WP_72 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_72' 0
+  #ITEM           WP_73 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_73' 2
+  #ITEM           WP_74 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_74' 4
+  #ITEM           WP_75 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_75' 6
+  #
+  #APPEND_ITEM WPRESULTS_19 8 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+  #ITEM           WP_76 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_76' 0
+  #ITEM           WP_77 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_77' 2
+  #ITEM           WP_78 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_78' 4
+  #ITEM           WP_79 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_79' 6
+  #
+  #APPEND_ITEM WPRESULTS_20 8 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+  #ITEM           WP_80 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_80' 0
+  #ITEM           WP_81 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_81' 2
+  #ITEM           WP_82 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_82' 4
+  #ITEM           WP_83 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_83' 6
+  #
+  #APPEND_ITEM WPRESULTS_21 8 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+  #ITEM           WP_84 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_84' 0
+  #ITEM           WP_85 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_85' 2
+  #ITEM           WP_86 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_86' 4
+  #ITEM           WP_87 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_87' 6
+  #
+  #APPEND_ITEM WPRESULTS_22 8 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+  #ITEM           WP_88 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_88' 0
+  #ITEM           WP_89 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_89' 2
+  #ITEM           WP_90 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_90' 4
+  #ITEM           WP_91 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_91' 6
+  #
+  #APPEND_ITEM WPRESULTS_23 8 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+  #ITEM           WP_92 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_92' 0
+  #ITEM           WP_93 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_93' 2
+  #ITEM           WP_94 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_94' 4
+  #ITEM           WP_95 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_95' 6
+  #
+  #APPEND_ITEM WPRESULTS_24 8 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+  #ITEM           WP_96 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_96' 0
+  #ITEM           WP_97 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_97' 2
+  #ITEM           WP_98 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_98' 4
+  #ITEM           WP_99 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_99' 6
+  #
+  #APPEND_ITEM WPRESULTS_25 8 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+  #ITEM           WP_100 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_100' 0
+  #ITEM           WP_101 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_101' 2
+  #ITEM           WP_102 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_102' 4
+  #ITEM           WP_103 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_103' 6
+  #
+  #APPEND_ITEM WPRESULTS_26 8 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+  #ITEM           WP_104 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_104' 0
+  #ITEM           WP_105 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_105' 2
+  #ITEM           WP_106 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_106' 4
+  #ITEM           WP_107 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_107' 6
+  #
+  #APPEND_ITEM WPRESULTS_27 8 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+  #ITEM           WP_108 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_108' 0
+  #ITEM           WP_109 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_109' 2
+  #ITEM           WP_110 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_110' 4
+  #ITEM           WP_111 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_111' 6
+  #
+  #APPEND_ITEM WPRESULTS_28 8 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+  #ITEM           WP_112 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_112' 0
+  #ITEM           WP_113 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_113' 2
+  #ITEM           WP_114 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_114' 4
+  #ITEM           WP_115 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_115' 6
+  #
+  #APPEND_ITEM WPRESULTS_29 8 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+  #ITEM           WP_116 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_116' 0
+  #ITEM           WP_117 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_117' 2
+  #ITEM           WP_118 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_118' 4
+  #ITEM           WP_119 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_119' 6
+  #
+  #APPEND_ITEM WPRESULTS_30 8 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+  #ITEM           WP_120 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_120' 0
+  #ITEM           WP_121 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_121' 2
+  #ITEM           WP_122 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_122' 4
+  #ITEM           WP_123 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_123' 6
+  #
+  #APPEND_ITEM WPRESULTS_31 8 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+  #ITEM           WP_124 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_124' 0
+  #ITEM           WP_125 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_125' 2
+  #ITEM           WP_126 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_126' 4
+  #ITEM           WP_127 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_127' 6
+  #
+  #APPEND_ITEM WPRESULTS_32 8 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+  #ITEM           WP_128 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_128' 0
+  #ITEM           WP_129 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_129' 2
+  #ITEM           WP_130 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_130' 4
+  #ITEM           WP_131 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_131' 6
+  #
+  #APPEND_ITEM WPRESULTS_33 8 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+  #ITEM           WP_132 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_132' 0
+  #ITEM           WP_133 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_133' 2
+  #ITEM           WP_134 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_134' 4
+  #ITEM           WP_135 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_135' 6
+  #
+  #APPEND_ITEM WPRESULTS_34 8 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+  #ITEM           WP_136 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_136' 0
+  #ITEM           WP_137 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_137' 2
+  #ITEM           WP_138 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_138' 4
+  #ITEM           WP_139 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_139' 6
+  #
+  #APPEND_ITEM WPRESULTS_35 8 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+  #ITEM           WP_140 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_140' 0
+  #ITEM           WP_141 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_141' 2
+  #ITEM           WP_142 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_142' 4
+  #ITEM           WP_143 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_143' 6
+  #
+  #APPEND_ITEM WPRESULTS_36 8 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+  #ITEM           WP_144 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_144' 0
+  #ITEM           WP_145 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_145' 2
+  #ITEM           WP_146 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_146' 4
+  #ITEM           WP_147 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_147' 6
+  #
+  #APPEND_ITEM WPRESULTS_37 8 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+  #ITEM           WP_148 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_148' 0
+  #ITEM           WP_149 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_149' 2
+  #ITEM           WP_150 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_150' 4
+  #ITEM           WP_151 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_151' 6
+  #
+  #APPEND_ITEM WPRESULTS_38 8 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+  #ITEM           WP_152 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_152' 0
+  #ITEM           WP_153 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_153' 2
+  #ITEM           WP_154 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_154' 4
+  #ITEM           WP_155 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_155' 6
+  #
+  #APPEND_ITEM WPRESULTS_39 8 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+  #ITEM           WP_156 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_156' 0
+  #ITEM           WP_157 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_157' 2
+  #ITEM           WP_158 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_158' 4
+  #ITEM           WP_159 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_159' 6
+  #
+  #APPEND_ITEM WPRESULTS_40 8 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+  #ITEM           WP_160 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_160' 0
+  #ITEM           WP_161 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_161' 2
+  #ITEM           WP_162 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_162' 4
+  #ITEM           WP_163 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_163' 6
+  #
+  #APPEND_ITEM WPRESULTS_41 8 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+  #ITEM           WP_164 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_164' 0
+  #ITEM           WP_165 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_165' 2
+  #ITEM           WP_166 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_166' 4
+  #ITEM           WP_167 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_167' 6
+  #
+  #APPEND_ITEM WPRESULTS_42 8 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+  #ITEM           WP_168 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_168' 0
+  #ITEM           WP_169 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_169' 2
+  #ITEM           WP_170 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_170' 4
+  #ITEM           WP_171 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_171' 6
+  #
+  #APPEND_ITEM WPRESULTS_43 8 UINT "Packed watchpoint results data, 2 bits per watchpoint."
+  #ITEM           WP_172 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_172' 0
+  #ITEM           WP_173 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_173' 2
+  #ITEM           WP_174 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_174' 4
+  #ITEM           WP_175 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_175' 6
+  #
+  #
+  #APPEND_ITEM APRESULTS_0 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_0 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_0' 0
+  #ITEM           AP_1 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_1' 2
+  #
+  #APPEND_ITEM APRESULTS_1 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_2 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_2' 0
+  #ITEM           AP_3 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_3' 2
+  #
+  #APPEND_ITEM APRESULTS_2 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_4 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_4' 0
+  #ITEM           AP_5 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_5' 2
+  #
+  #APPEND_ITEM APRESULTS_3 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_6 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_6' 0
+  #ITEM           AP_7 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_7' 2
+  #
+  #APPEND_ITEM APRESULTS_4 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_8 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_8' 0
+  #ITEM           AP_9 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_9' 2
+  #
+  #APPEND_ITEM APRESULTS_5 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_10 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_10' 0
+  #ITEM           AP_11 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_11' 2
+  #
+  #APPEND_ITEM APRESULTS_6 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_12 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_12' 0
+  #ITEM           AP_13 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_13' 2
+  #
+  #APPEND_ITEM APRESULTS_7 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_14 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_14' 0
+  #ITEM           AP_15 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_15' 2
+  #
+  #APPEND_ITEM APRESULTS_8 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_16 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_16' 0
+  #ITEM           AP_17 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_17' 2
+  #
+  #APPEND_ITEM APRESULTS_9 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_18 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_18' 0
+  #ITEM           AP_19 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_19' 2
+  #
+  #APPEND_ITEM APRESULTS_10 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_20 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_20' 0
+  #ITEM           AP_21 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_21' 2
+  #
+  #APPEND_ITEM APRESULTS_11 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_22 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_22' 0
+  #ITEM           AP_23 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_23' 2
+  #
+  #APPEND_ITEM APRESULTS_12 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_24 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_24' 0
+  #ITEM           AP_25 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_25' 2
+  #
+  #APPEND_ITEM APRESULTS_13 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_26 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_26' 0
+  #ITEM           AP_27 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_27' 2
+  #
+  #APPEND_ITEM APRESULTS_14 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_28 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_28' 0
+  #ITEM           AP_29 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_29' 2
+  #
+  #APPEND_ITEM APRESULTS_15 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_30 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_30' 0
+  #ITEM           AP_31 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_31' 2
+  #
+  #APPEND_ITEM APRESULTS_16 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_32 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_32' 0
+  #ITEM           AP_33 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_33' 2
+  #
+  #APPEND_ITEM APRESULTS_17 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_34 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_34' 0
+  #ITEM           AP_35 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_35' 2
+  #
+  #APPEND_ITEM APRESULTS_18 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_36 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_36' 0
+  #ITEM           AP_37 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_37' 2
+  #
+  #APPEND_ITEM APRESULTS_19 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_38 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_38' 0
+  #ITEM           AP_39 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_39' 2
+  #
+  #APPEND_ITEM APRESULTS_20 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_40 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_40' 0
+  #ITEM           AP_41 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_41' 2
+  #
+  #APPEND_ITEM APRESULTS_21 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_42 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_42' 0
+  #ITEM           AP_43 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_43' 2
+  #
+  #APPEND_ITEM APRESULTS_22 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_44 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_44' 0
+  #ITEM           AP_45 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_45' 2
+  #
+  #APPEND_ITEM APRESULTS_23 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_46 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_46' 0
+  #ITEM           AP_47 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_47' 2
+  #
+  #APPEND_ITEM APRESULTS_24 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_48 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_48' 0
+  #ITEM           AP_49 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_49' 2
+  #
+  #APPEND_ITEM APRESULTS_25 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_50 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_50' 0
+  #ITEM           AP_51 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_51' 2
+  #
+  #APPEND_ITEM APRESULTS_26 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_52 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_52' 0
+  #ITEM           AP_53 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_53' 2
+  #
+  #APPEND_ITEM APRESULTS_27 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_54 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_54' 0
+  #ITEM           AP_55 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_55' 2
+  #
+  #APPEND_ITEM APRESULTS_28 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_56 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_56' 0
+  #ITEM           AP_57 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_57' 2
+  #
+  #APPEND_ITEM APRESULTS_29 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_58 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_58' 0
+  #ITEM           AP_59 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_59' 2
+  #
+  #APPEND_ITEM APRESULTS_30 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_60 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_60' 0
+  #ITEM           AP_61 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_61' 2
+  #
+  #APPEND_ITEM APRESULTS_31 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_62 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_62' 0
+  #ITEM           AP_63 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_63' 2
+  #
+  #APPEND_ITEM APRESULTS_32 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_64 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_64' 0
+  #ITEM           AP_65 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_65' 2
+  #
+  #APPEND_ITEM APRESULTS_33 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_66 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_66' 0
+  #ITEM           AP_67 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_67' 2
+  #
+  #APPEND_ITEM APRESULTS_34 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_68 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_68' 0
+  #ITEM           AP_69 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_69' 2
+  #
+  #APPEND_ITEM APRESULTS_35 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_70 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_70' 0
+  #ITEM           AP_71 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_71' 2
+  #
+  #APPEND_ITEM APRESULTS_36 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_72 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_72' 0
+  #ITEM           AP_73 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_73' 2
+  #
+  #APPEND_ITEM APRESULTS_37 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_74 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_74' 0
+  #ITEM           AP_75 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_75' 2
+  #
+  #APPEND_ITEM APRESULTS_38 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_76 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_76' 0
+  #ITEM           AP_77 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_77' 2
+  #
+  #APPEND_ITEM APRESULTS_39 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_78 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_78' 0
+  #ITEM           AP_79 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_79' 2
+  #
+  #APPEND_ITEM APRESULTS_40 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_80 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_80' 0
+  #ITEM           AP_81 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_81' 2
+  #
+  #APPEND_ITEM APRESULTS_41 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_82 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_82' 0
+  #ITEM           AP_83 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_83' 2
+  #
+  #APPEND_ITEM APRESULTS_42 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_84 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_84' 0
+  #ITEM           AP_85 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_85' 2
+  #
+  #APPEND_ITEM APRESULTS_43 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_86 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_86' 0
+  #ITEM           AP_87 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_87' 2
+  #
+  #APPEND_ITEM APRESULTS_44 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_88 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_88' 0
+  #ITEM           AP_89 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_89' 2
+  #
+  #APPEND_ITEM APRESULTS_45 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_90 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_90' 0
+  #ITEM           AP_91 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_91' 2
+  #
+  #APPEND_ITEM APRESULTS_46 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_92 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_92' 0
+  #ITEM           AP_93 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_93' 2
+  #
+  #APPEND_ITEM APRESULTS_47 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_94 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_94' 0
+  #ITEM           AP_95 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_95' 2
+  #
+  #APPEND_ITEM APRESULTS_48 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_96 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_96' 0
+  #ITEM           AP_97 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_97' 2
+  #
+  #APPEND_ITEM APRESULTS_49 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_98 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_98' 0
+  #ITEM           AP_99 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_99' 2
+  #
+  #APPEND_ITEM APRESULTS_50 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_100 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_100' 0
+  #ITEM           AP_101 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_101' 2
+  #
+  #APPEND_ITEM APRESULTS_51 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_102 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_102' 0
+  #ITEM           AP_103 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_103' 2
+  #
+  #APPEND_ITEM APRESULTS_52 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_104 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_104' 0
+  #ITEM           AP_105 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_105' 2
+  #
+  #APPEND_ITEM APRESULTS_53 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_106 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_106' 0
+  #ITEM           AP_107 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_107' 2
+  #
+  #APPEND_ITEM APRESULTS_54 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_108 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_108' 0
+  #ITEM           AP_109 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_109' 2
+  #
+  #APPEND_ITEM APRESULTS_55 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_110 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_110' 0
+  #ITEM           AP_111 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_111' 2
+  #
+  #APPEND_ITEM APRESULTS_56 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_112 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_112' 0
+  #ITEM           AP_113 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_113' 2
+  #
+  #APPEND_ITEM APRESULTS_57 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_114 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_114' 0
+  #ITEM           AP_115 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_115' 2
+  #
+  #APPEND_ITEM APRESULTS_58 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_116 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_116' 0
+  #ITEM           AP_117 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_117' 2
+  #
+  #APPEND_ITEM APRESULTS_59 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_118 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_118' 0
+  #ITEM           AP_119 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_119' 2
+  #
+  #APPEND_ITEM APRESULTS_60 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_120 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_120' 0
+  #ITEM           AP_121 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_121' 2
+  #
+  #APPEND_ITEM APRESULTS_61 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_122 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_122' 0
+  #ITEM           AP_123 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_123' 2
+  #
+  #APPEND_ITEM APRESULTS_62 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_124 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_124' 0
+  #ITEM           AP_125 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_125' 2
+  #
+  #APPEND_ITEM APRESULTS_63 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_126 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_126' 0
+  #ITEM           AP_127 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_127' 2
+  #
+  #APPEND_ITEM APRESULTS_64 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_128 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_128' 0
+  #ITEM           AP_129 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_129' 2
+  #
+  #APPEND_ITEM APRESULTS_65 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_130 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_130' 0
+  #ITEM           AP_131 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_131' 2
+  #
+  #APPEND_ITEM APRESULTS_66 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_132 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_132' 0
+  #ITEM           AP_133 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_133' 2
+  #
+  #APPEND_ITEM APRESULTS_67 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_134 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_134' 0
+  #ITEM           AP_135 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_135' 2
+  #
+  #APPEND_ITEM APRESULTS_68 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_136 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_136' 0
+  #ITEM           AP_137 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_137' 2
+  #
+  #APPEND_ITEM APRESULTS_69 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_138 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_138' 0
+  #ITEM           AP_139 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_139' 2
+  #
+  #APPEND_ITEM APRESULTS_70 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_140 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_140' 0
+  #ITEM           AP_141 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_141' 2
+  #
+  #APPEND_ITEM APRESULTS_71 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_142 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_142' 0
+  #ITEM           AP_143 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_143' 2
+  #
+  #APPEND_ITEM APRESULTS_72 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_144 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_144' 0
+  #ITEM           AP_145 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_145' 2
+  #
+  #APPEND_ITEM APRESULTS_73 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_146 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_146' 0
+  #ITEM           AP_147 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_147' 2
+  #
+  #APPEND_ITEM APRESULTS_74 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_148 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_148' 0
+  #ITEM           AP_149 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_149' 2
+  #
+  #APPEND_ITEM APRESULTS_75 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_150 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_150' 0
+  #ITEM           AP_151 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_151' 2
+  #
+  #APPEND_ITEM APRESULTS_76 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_152 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_152' 0
+  #ITEM           AP_153 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_153' 2
+  #
+  #APPEND_ITEM APRESULTS_77 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_154 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_154' 0
+  #ITEM           AP_155 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_155' 2
+  #
+  #APPEND_ITEM APRESULTS_78 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_156 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_156' 0
+  #ITEM           AP_157 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_157' 2
+  #
+  #APPEND_ITEM APRESULTS_79 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_158 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_158' 0
+  #ITEM           AP_159 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_159' 2
+  #
+  #APPEND_ITEM APRESULTS_80 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_160 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_160' 0
+  #ITEM           AP_161 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_161' 2
+  #
+  #APPEND_ITEM APRESULTS_81 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_162 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_162' 0
+  #ITEM           AP_163 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_163' 2
+  #
+  #APPEND_ITEM APRESULTS_82 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_164 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_164' 0
+  #ITEM           AP_165 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_165' 2
+  #
+  #APPEND_ITEM APRESULTS_83 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_166 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_166' 0
+  #ITEM           AP_167 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_167' 2
+  #
+  #APPEND_ITEM APRESULTS_84 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_168 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_168' 0
+  #ITEM           AP_169 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_169' 2
+  #
+  #APPEND_ITEM APRESULTS_85 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_170 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_170' 0
+  #ITEM           AP_171 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_171' 2
+  #
+  #APPEND_ITEM APRESULTS_86 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_172 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_172' 0
+  #ITEM           AP_173 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_173' 2
+  #
+  #APPEND_ITEM APRESULTS_87 8 UINT "Packed actionpoint results data, 4 bits per actionpoint."
+  #ITEM           AP_174 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_174' 0
+  #ITEM           AP_175 0 0 DERIVED     ""
+  #  READ_CONVERSION bit_field_conversion.rb 'WP_175' 2
+  #
+
+  APPEND_ITEM PASSIVERTSEXECCOUNT 16 UINT "Total count of RTS sequences not initiated because the LC state is set to LC_STATE_PASSIVE."
+  APPEND_ITEM WPSINUSE 16 UINT "How many watchpoints are currently in effect."
+  APPEND_ITEM ACTIVEAPS 16 UINT "How many actionpoints are currently active."
+  APPEND_ITEM PAD16 16 UINT ""
+  APPEND_ITEM APSAMPLECOUNT 32 UINT "Total count of Actionpoints sampled."
+  APPEND_ITEM MONITOREDMSGCOUNT 32 UINT "Total count of messages monitored for watchpoints."
+  APPEND_ITEM RTSEXECCOUNT 32 UINT "Total count of RTS sequences initiated."

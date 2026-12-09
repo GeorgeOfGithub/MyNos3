@@ -1,0 +1,70 @@
+# Ignore build folders and compiled artifacts
+build/
+build-cov/
+install/
+exe/
+*.o
+*.so
+*.a
+*.bin
+*.out
+CMakeCache.txt
+CMakeFiles/
+.vscode/
+
+# Ignore live telemetry, attack logs, and COSMOS outputs
+# (keep the directories themselves so a fresh clone has them with the
+# cloning user's ownership; otherwise Docker bind-mounts in elk/ auto-create
+# them as root, breaking subsequent host-side writes from `make launch`).
+nos3/attack_logs/*
+!nos3/attack_logs/.gitkeep
+nos3/gsw/cosmos/outputs/
+nos3/omni_logs/*
+!nos3/omni_logs/.gitkeep
+
+# Large generated telemetry exports exceed GitHub's per-file upload limit
+/nos3_telemetry_raw_long.csv
+/nos3_telemetry_latest_15m.csv
+/nos3_telemetry_latest_2m.csv
+/nos3_telemetry_aggregated.csv
+
+# General log file ignore
+*.log
+nos3/fsw_syslog_test.txt
+
+# Generated coverage reports under nos3/docs/coverage/. Keep the tracked
+# SVG badges (branch-coverage-badge.svg, line-coverage-badge.svg); ignore
+# the per-source-file HTMLs, rollup index, CSS, and XML that
+# scripts/coverage.sh regenerates on every run.
+nos3/docs/coverage/coverage_report.*
+
+# Generated repo tree
+repo_tree.txt
+
+# AI agent tooling - local to each developer's environment
+.ai-memory/
+.claude/
+.codex
+.mcp.json
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+
+# Node / npm (used by local tooling only, not part of the project)
+node_modules/
+package.json
+package-lock.json
+
+# Python bytecode caches
+__pycache__/
+*.pyc
+
+# Python virtual environments (developer-local)
+ai-env/
+
+# Developer-local editor and AI tool config
+.cursorrules
+.windsurfrules
+
+# Yamcs (Maven) build output
+nos3/gsw/yamcs/**/target/

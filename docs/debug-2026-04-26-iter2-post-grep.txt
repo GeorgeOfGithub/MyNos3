@@ -1,0 +1,42 @@
+=== iter2 fresh run grep: 2026-04-26T01:19:32Z ===
+
+=== per-file hit counts ===
+   145  cfs_evs.log
+     0  cpu_monitor.log
+     0  god_view.log
+     4  nos3-blackboard.log
+     1  nos3-cam.log
+    20  nos3-css.log
+    22  nos3-eps.log
+    20  nos3-fss.log
+    17  nos3-gps.log
+    18  nos3-imu.log
+    14  nos3-mag.log
+     2  nos3-radio.log
+     2  nos3-rw0.log
+     2  nos3-rw1.log
+     2  nos3-rw2.log
+     1  nos3-sample.log
+     1  nos3-startrk.log
+     1  nos3-thruster.log
+     0  nos3-torquer.log
+     4  nos3-truth42.log
+    51  tlm_hk_decoded.log
+
+=== Parsing exception count by sim ===
+
+=== nos3-imu.log post-fix (top 10) ===
+      8  [WARNING] - SimDataNSocketProvider::connect_as_N_socket_client:  Warning... failed to connect host fortytwo, port N... retrying in N seconds.
+      8  [WARNING] - SimDataNSocketProvider::connect_as_N_socket_client:  Continuing, but could not connect socket for host fortytwo, port N: Connection refused
+      1     <!-- N.N UTC = N/N/N N:N:N.N UTC (DEFAULT) -->
+      1  [ DEBUG ] - SimDataNSocketProvider::SimDataNSocketProvider:  No COMMAND port (N) to N requested, none connected.
+
+=== nos3-rw0.log post-fix (top 10) ===
+      1     <!-- N.N UTC = N/N/N N:N:N.N UTC (DEFAULT) -->
+      1 <common><log-config-file>sim_log_config.xml</log-config-file><!-- https://nsidc.org/data/icesat/glas-date-conversion-tool/date_convert/​ --><!-- N.N UTC = N/N/N N:N:N.N UTC --><!-- N.N UTC = N/N/N N:N:N.N UTC --><!-- N.N UTC = N/N/N N:N:N.N UTC --><!-- N.N UTC = N/N/N N:N:N.N UTC (DEFAULT) --><absolute-start-time>N.N</absolute-start-time><sim-microseconds-per-tick>N</sim-microseconds-per-tick><real-microseconds-per-tick>N</real-microseconds-per-tick><nos-connection-string>tcp://nos-engine-server:N</nos-connection-string></common><simulator><name>generic-reactionwheel-simN</name><active>true</active><library>libgeneric_rw_sim.so</library><hardware-model><type>GENERICREACTIONWHEELHARDWARE</type><connections><connection><type>command</type><bus-name>command</bus-name><node-name>rwN-command</node-name></connection><connection><type>usart</type><bus-name>usart_N</bus-name><node-port>N</node-port></connection></connections><data-provider><type>GENERICRWSIMDATANSOCKETPROVIDER</type><hostname>fortytwo</hostname><port>N</port><command-port>N</command-port><max-connection-attempts>N</max-connection-attempts><retry-wait-seconds>N</retry-wait-seconds><spacecraft>N</spacecraft><reactionwheel>N</reactionwheel></data-provider><!--<data-provider>
+
+=== nos3-mag.log post-fix (top 10) ===
+      6  [WARNING] - SimDataNSocketProvider::connect_as_N_socket_client:  Warning... failed to connect host fortytwo, port N... retrying in N seconds.
+      6  [WARNING] - SimDataNSocketProvider::connect_as_N_socket_client:  Continuing, but could not connect socket for host fortytwo, port N: Connection refused
+      1     <!-- N.N UTC = N/N/N N:N:N.N UTC (DEFAULT) -->
+      1  [ DEBUG ] - SimDataNSocketProvider::SimDataNSocketProvider:  No COMMAND port (N) to N requested, none connected.

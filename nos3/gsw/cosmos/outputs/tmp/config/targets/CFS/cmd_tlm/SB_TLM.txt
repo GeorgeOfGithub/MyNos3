@@ -1,0 +1,283 @@
+TELEMETRY CFS CFE_SB_HKMSG LITTLE_ENDIAN "Software Bus task housekeeping Packet"
+  APPEND_ID_ITEM CCSDS_STREAMID 16 UINT 0x0803 "CCSDS Packet Identification" BIG_ENDIAN
+  APPEND_ITEM CCSDS_SEQUENCE 16 UINT "CCSDS Packet Sequence Control" BIG_ENDIAN
+  APPEND_ITEM CCSDS_LENGTH 16 UINT "CCSDS Packet Data Length" BIG_ENDIAN
+  APPEND_ITEM CCSDS_SECONDS 32 UINT "CCSDS Telemetry Secondary Header (seconds)" BIG_ENDIAN
+  APPEND_ITEM CCSDS_SUBSECS 16 UINT "CCSDS Telemetry Secondary Header (subseconds)" BIG_ENDIAN
+  APPEND_ITEM CCSDS_SPARE 32 UINT ""
+  APPEND_ITEM COMMANDCNT 8 UINT "Count of valid commands received."
+  APPEND_ITEM CMDERRCNT 8 UINT "Count of invalid commands received."
+  APPEND_ITEM NOSUBSCRIBERSCNT 8 UINT "Count pkts sent with no subscribers."
+  APPEND_ITEM MSGSENDERRCNT 8 UINT "Count of message send errors."
+  APPEND_ITEM MSGRECEIVEERRCNT 8 UINT "Count of message receive errors."
+  APPEND_ITEM INTERNALERRCNT 8 UINT "Count of queue read or write errors."
+  APPEND_ITEM CREATEPIPEERRCNT 8 UINT "Count of errors in create pipe API."
+  APPEND_ITEM SUBSCRIBEERRCNT 8 UINT "Count of errors in subscribe API."
+  APPEND_ITEM SPARE 8 UINT "Spare Byte."
+  APPEND_ITEM DUPSUBSCRIPTIONSCNT 8 UINT "Count of duplicate subscriptions."
+  
+      APPEND_ITEM SPARE2ALIGN_1 8 UINT "Spare bytes to ensure alignment. byte 1"
+  
+      APPEND_ITEM SPARE2ALIGN_2 8 UINT "Spare bytes to ensure alignment. byte 2"
+  
+  APPEND_ITEM PIPEOVERFLOWERRCNT 16 UINT "Count of pipe overflow errors."
+  APPEND_ITEM MSGLIMERRCNT 16 UINT "Count of msg id to pipe errors."
+  APPEND_ITEM MEMPOOLHANDLE 32 UINT "Handle to SB's Memory Pool."
+  APPEND_ITEM MEMINUSE 32 UINT "Memory in use."
+  APPEND_ITEM UNMARKEDMEM 32 UINT "cfg param CFE_SB_BUF_MEMORY_BYTES minus Peak Memory in use"
+
+TELEMETRY CFS CFE_SB_PREVSUBMSG LITTLE_ENDIAN "SB Previous Subscriptions Packet"
+  APPEND_ID_ITEM CCSDS_STREAMID 16 UINT 0x080D "CCSDS Packet Identification" BIG_ENDIAN
+  APPEND_ITEM CCSDS_SEQUENCE 16 UINT "CCSDS Packet Sequence Control" BIG_ENDIAN
+  APPEND_ITEM CCSDS_LENGTH 16 UINT "CCSDS Packet Data Length" BIG_ENDIAN
+  APPEND_ITEM CCSDS_SECONDS 32 UINT "CCSDS Telemetry Secondary Header (seconds)" BIG_ENDIAN
+  APPEND_ITEM CCSDS_SUBSECS 16 UINT "CCSDS Telemetry Secondary Header (subseconds)" BIG_ENDIAN
+  APPEND_ITEM CCSDS_SPARE 32 UINT ""
+  APPEND_ITEM PKTSEGMENT 32 UINT "Pkt number(starts at 1) in the series."
+  APPEND_ITEM TOTALSEGMENTS 32 UINT "Total number of pkts needed to complete the request."
+  APPEND_ITEM ENTRIES 32 UINT "Number of entries in the pkt."
+  APPEND_ITEM MSGID1 16 UINT "MsgId portion of the subscription."
+  APPEND_ITEM PRIORITY1 8 UINT "Specify high(1) or low(0) message priority for off-board routing, currently unused."
+  APPEND_ITEM RELIABILITY1 8 UINT "Specify high(1) or low(0) message transfer reliability for off-board routing, currently unused."
+  APPEND_ITEM PIPEID1 8 UINT "PipeId portion of the subscription."
+  APPEND_ITEM MSGID2 16 UINT "MsgId portion of the subscription."
+  APPEND_ITEM PRIORITY2 8 UINT "Specify high(1) or low(0) message priority for off-board routing, currently unused."
+  APPEND_ITEM RELIABILITY2 8 UINT "Specify high(1) or low(0) message transfer reliability for off-board routing, currently unused."
+  APPEND_ITEM PIPEID2 8 UINT "PipeId portion of the subscription."
+  APPEND_ITEM MSGID3 16 UINT "MsgId portion of the subscription."
+  APPEND_ITEM PRIORITY3 8 UINT "Specify high(1) or low(0) message priority for off-board routing, currently unused."
+  APPEND_ITEM RELIABILITY3 8 UINT "Specify high(1) or low(0) message transfer reliability for off-board routing, currently unused."
+  APPEND_ITEM PIPEID3 8 UINT "PipeId portion of the subscription."
+  APPEND_ITEM MSGID4 16 UINT "MsgId portion of the subscription."
+  APPEND_ITEM PRIORITY4 8 UINT "Specify high(1) or low(0) message priority for off-board routing, currently unused."
+  APPEND_ITEM RELIABILITY4 8 UINT "Specify high(1) or low(0) message transfer reliability for off-board routing, currently unused."
+  APPEND_ITEM PIPEID4 8 UINT "PipeId portion of the subscription."
+  APPEND_ITEM MSGID5 16 UINT "MsgId portion of the subscription."
+  APPEND_ITEM PRIORITY5 8 UINT "Specify high(1) or low(0) message priority for off-board routing, currently unused."
+  APPEND_ITEM RELIABILITY5 8 UINT "Specify high(1) or low(0) message transfer reliability for off-board routing, currently unused."
+  APPEND_ITEM PIPEID5 8 UINT "PipeId portion of the subscription."
+  APPEND_ITEM MSGID6 16 UINT "MsgId portion of the subscription."
+  APPEND_ITEM PRIORITY6 8 UINT "Specify high(1) or low(0) message priority for off-board routing, currently unused."
+  APPEND_ITEM RELIABILITY6 8 UINT "Specify high(1) or low(0) message transfer reliability for off-board routing, currently unused."
+  APPEND_ITEM PIPEID6 8 UINT "PipeId portion of the subscription."
+  APPEND_ITEM MSGID7 16 UINT "MsgId portion of the subscription."
+  APPEND_ITEM PRIORITY7 8 UINT "Specify high(1) or low(0) message priority for off-board routing, currently unused."
+  APPEND_ITEM RELIABILITY7 8 UINT "Specify high(1) or low(0) message transfer reliability for off-board routing, currently unused."
+  APPEND_ITEM PIPEID7 8 UINT "PipeId portion of the subscription."
+  APPEND_ITEM MSGID8 16 UINT "MsgId portion of the subscription."
+  APPEND_ITEM PRIORITY8 8 UINT "Specify high(1) or low(0) message priority for off-board routing, currently unused."
+  APPEND_ITEM RELIABILITY8 8 UINT "Specify high(1) or low(0) message transfer reliability for off-board routing, currently unused."
+  APPEND_ITEM PIPEID8 8 UINT "PipeId portion of the subscription."
+  APPEND_ITEM MSGID9 16 UINT "MsgId portion of the subscription."
+  APPEND_ITEM PRIORITY9 8 UINT "Specify high(1) or low(0) message priority for off-board routing, currently unused."
+  APPEND_ITEM RELIABILITY9 8 UINT "Specify high(1) or low(0) message transfer reliability for off-board routing, currently unused."
+  APPEND_ITEM PIPEID9 8 UINT "PipeId portion of the subscription."
+  APPEND_ITEM MSGID10 16 UINT "MsgId portion of the subscription."
+  APPEND_ITEM PRIORITY10 8 UINT "Specify high(1) or low(0) message priority for off-board routing, currently unused."
+  APPEND_ITEM RELIABILITY10 8 UINT "Specify high(1) or low(0) message transfer reliability for off-board routing, currently unused."
+  APPEND_ITEM PIPEID10 8 UINT "PipeId portion of the subscription."
+  APPEND_ITEM MSGID11 16 UINT "MsgId portion of the subscription."
+  APPEND_ITEM PRIORITY11 8 UINT "Specify high(1) or low(0) message priority for off-board routing, currently unused."
+  APPEND_ITEM RELIABILITY11 8 UINT "Specify high(1) or low(0) message transfer reliability for off-board routing, currently unused."
+  APPEND_ITEM PIPEID11 8 UINT "PipeId portion of the subscription."
+  APPEND_ITEM MSGID12 16 UINT "MsgId portion of the subscription."
+  APPEND_ITEM PRIORITY12 8 UINT "Specify high(1) or low(0) message priority for off-board routing, currently unused."
+  APPEND_ITEM RELIABILITY12 8 UINT "Specify high(1) or low(0) message transfer reliability for off-board routing, currently unused."
+  APPEND_ITEM PIPEID12 8 UINT "PipeId portion of the subscription."
+  APPEND_ITEM MSGID13 16 UINT "MsgId portion of the subscription."
+  APPEND_ITEM PRIORITY13 8 UINT "Specify high(1) or low(0) message priority for off-board routing, currently unused."
+  APPEND_ITEM RELIABILITY13 8 UINT "Specify high(1) or low(0) message transfer reliability for off-board routing, currently unused."
+  APPEND_ITEM PIPEID13 8 UINT "PipeId portion of the subscription."
+  APPEND_ITEM MSGID14 16 UINT "MsgId portion of the subscription."
+  APPEND_ITEM PRIORITY14 8 UINT "Specify high(1) or low(0) message priority for off-board routing, currently unused."
+  APPEND_ITEM RELIABILITY14 8 UINT "Specify high(1) or low(0) message transfer reliability for off-board routing, currently unused."
+  APPEND_ITEM PIPEID14 8 UINT "PipeId portion of the subscription."
+  APPEND_ITEM MSGID15 16 UINT "MsgId portion of the subscription."
+  APPEND_ITEM PRIORITY15 8 UINT "Specify high(1) or low(0) message priority for off-board routing, currently unused."
+  APPEND_ITEM RELIABILITY15 8 UINT "Specify high(1) or low(0) message transfer reliability for off-board routing, currently unused."
+  APPEND_ITEM PIPEID15 8 UINT "PipeId portion of the subscription."
+  APPEND_ITEM MSGID16 16 UINT "MsgId portion of the subscription."
+  APPEND_ITEM PRIORITY16 8 UINT "Specify high(1) or low(0) message priority for off-board routing, currently unused."
+  APPEND_ITEM RELIABILITY16 8 UINT "Specify high(1) or low(0) message transfer reliability for off-board routing, currently unused."
+  APPEND_ITEM PIPEID16 8 UINT "PipeId portion of the subscription."
+  APPEND_ITEM MSGID17 16 UINT "MsgId portion of the subscription."
+  APPEND_ITEM PRIORITY17 8 UINT "Specify high(1) or low(0) message priority for off-board routing, currently unused."
+  APPEND_ITEM RELIABILITY17 8 UINT "Specify high(1) or low(0) message transfer reliability for off-board routing, currently unused."
+  APPEND_ITEM PIPEID17 8 UINT "PipeId portion of the subscription."
+  APPEND_ITEM MSGID18 16 UINT "MsgId portion of the subscription."
+  APPEND_ITEM PRIORITY18 8 UINT "Specify high(1) or low(0) message priority for off-board routing, currently unused."
+  APPEND_ITEM RELIABILITY18 8 UINT "Specify high(1) or low(0) message transfer reliability for off-board routing, currently unused."
+  APPEND_ITEM PIPEID18 8 UINT "PipeId portion of the subscription."
+  APPEND_ITEM MSGID19 16 UINT "MsgId portion of the subscription."
+  APPEND_ITEM PRIORITY19 8 UINT "Specify high(1) or low(0) message priority for off-board routing, currently unused."
+  APPEND_ITEM RELIABILITY19 8 UINT "Specify high(1) or low(0) message transfer reliability for off-board routing, currently unused."
+  APPEND_ITEM PIPEID19 8 UINT "PipeId portion of the subscription."
+  APPEND_ITEM MSGID20 16 UINT "MsgId portion of the subscription."
+  APPEND_ITEM PRIORITY20 8 UINT "Specify high(1) or low(0) message priority for off-board routing, currently unused."
+  APPEND_ITEM RELIABILITY20 8 UINT "Specify high(1) or low(0) message transfer reliability for off-board routing, currently unused."
+  APPEND_ITEM PIPEID20 8 UINT "PipeId portion of the subscription."
+
+TELEMETRY CFS CFE_SB_STATMSG LITTLE_ENDIAN "SB Statistics Telemetry Packet"
+  APPEND_ID_ITEM CCSDS_STREAMID 16 UINT 0x080A "CCSDS Packet Identification" BIG_ENDIAN
+  APPEND_ITEM CCSDS_SEQUENCE 16 UINT "CCSDS Packet Sequence Control" BIG_ENDIAN
+  APPEND_ITEM CCSDS_LENGTH 16 UINT "CCSDS Packet Data Length" BIG_ENDIAN
+  APPEND_ITEM CCSDS_SECONDS 32 UINT "CCSDS Telemetry Secondary Header (seconds)" BIG_ENDIAN
+  APPEND_ITEM CCSDS_SUBSECS 16 UINT "CCSDS Telemetry Secondary Header (subseconds)" BIG_ENDIAN
+  APPEND_ITEM CCSDS_SPARE 32 UINT ""
+  APPEND_ITEM MSGIDSINUSE 32 UINT "Current number of MsgIds with a destination."
+  APPEND_ITEM PEAKMSGIDSINUSE 32 UINT "Peak number of MsgIds with a destination."
+  APPEND_ITEM MAXMSGIDSALLOWED 32 UINT "cFE Cfg Param CFE_SB_MAX_MSG_IDS"
+  APPEND_ITEM PIPESINUSE 32 UINT "Number of pipes currently in use."
+  APPEND_ITEM PEAKPIPESINUSE 32 UINT "Peak number of pipes since last reboot."
+  APPEND_ITEM MAXPIPESALLOWED 32 UINT "cFE Cfg Param CFE_SB_MAX_PIPES"
+  APPEND_ITEM MEMINUSE 32 UINT "Memory bytes currently in use for SB msg transfers."
+  APPEND_ITEM PEAKMEMINUSE 32 UINT "Peak memory bytes in use for SB msg transfers."
+  APPEND_ITEM MAXMEMALLOWED 32 UINT "cFE Cfg Param CFE_SB_BUF_MEMORY_BYTES"
+  APPEND_ITEM SUBSCRIPTIONSINUSE 32 UINT "Number of current subscriptions."
+  APPEND_ITEM PEAKSUBSCRIPTIONSINUSE 32 UINT "Peak number of subscriptions."
+  APPEND_ITEM MAXSUBSCRIPTIONSALLOWED 32 UINT "product of CFE_SB_MAX_MSG_IDS and CFE_SB_MAX_DEST_PER_PKT"
+  APPEND_ITEM SBBUFFERSINUSE 32 UINT "Number of SB message buffers currently in use."
+  APPEND_ITEM PEAKSBBUFFERSINUSE 32 UINT "Max number of SB message buffers in use."
+  APPEND_ITEM MAXPIPEDEPTHALLOWED 32 UINT "cFE Cfg Param CFE_SB_MAX_PIPE_DEPTH"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_1 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 1"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_2 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 2"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_3 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 3"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_4 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 4"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_5 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 5"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_6 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 6"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_7 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 7"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_8 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 8"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_9 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 9"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_10 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 10"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_11 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 11"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_12 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 12"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_13 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 13"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_14 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 14"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_15 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 15"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_16 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 16"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_17 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 17"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_18 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 18"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_19 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 19"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_20 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 20"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_21 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 21"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_22 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 22"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_23 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 23"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_24 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 24"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_25 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 25"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_26 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 26"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_27 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 27"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_28 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 28"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_29 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 29"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_30 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 30"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_31 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 31"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_32 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 32"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_33 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 33"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_34 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 34"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_35 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 35"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_36 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 36"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_37 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 37"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_38 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 38"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_39 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 39"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_40 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 40"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_41 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 41"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_42 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 42"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_43 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 43"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_44 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 44"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_45 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 45"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_46 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 46"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_47 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 47"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_48 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 48"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_49 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 49"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_50 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 50"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_51 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 51"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_52 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 52"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_53 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 53"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_54 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 54"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_55 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 55"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_56 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 56"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_57 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 57"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_58 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 58"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_59 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 59"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_60 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 60"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_61 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 61"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_62 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 62"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_63 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 63"
+  
+      APPEND_ITEM PIPEDEPTHSTATS_64 64 UINT "Pipe Depth Statistics CFE_SB_PipeDepthStats_t. byte 64"
+  
+
+TELEMETRY CFS CFE_SB_SUBRPRTMSG LITTLE_ENDIAN "SB Subscription Report Packet"
+  APPEND_ID_ITEM CCSDS_STREAMID 16 UINT 0x080E "CCSDS Packet Identification" BIG_ENDIAN
+  APPEND_ITEM CCSDS_SEQUENCE 16 UINT "CCSDS Packet Sequence Control" BIG_ENDIAN
+  APPEND_ITEM CCSDS_LENGTH 16 UINT "CCSDS Packet Data Length" BIG_ENDIAN
+  APPEND_ITEM CCSDS_SECONDS 32 UINT "CCSDS Telemetry Secondary Header (seconds)" BIG_ENDIAN
+  APPEND_ITEM CCSDS_SUBSECS 16 UINT "CCSDS Telemetry Secondary Header (subseconds)" BIG_ENDIAN
+  APPEND_ITEM CCSDS_SPARE 32 UINT ""
+  APPEND_ITEM SUBTYPE 8 UINT "Subscription or Unsubscription."
+  APPEND_ITEM MSGID 16 UINT "MsgId subscribed or unsubscribe to."
+  APPEND_ITEM QOS_PRIORITY 8 UINT "Specify high(1) or low(0) message priority for off-board routing, currently unused. (Parent: Quality of Service, used only for interprocessor communication.)"
+  APPEND_ITEM QOS_RELIABILITY 8 UINT "Specify high(1) or low(0) message transfer reliability for off-board routing, currently unused. (Parent: Quality of Service, used only for interprocessor communication.)"
+  APPEND_ITEM PIPE 8 UINT "Destination pipe id to send above msg id."

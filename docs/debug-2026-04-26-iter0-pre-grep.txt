@@ -1,0 +1,68 @@
+=== baseline grep run: 2026-04-26T00:49:16Z ===
+=== source: /home/vscode/nos3_runs/denmark-ipc-fix-verified-1777091148 ===
+=== regex: error|\berr\b|failed|failure|fault|invalid|exception|unable|cannot|refused|denied|timeout|timed out|panic|fatal|no valid|no subscribers|none connected|not found ===
+
+=== per-file hit counts ===
+   290  cfs_evs.log
+     0  cpu_monitor.log
+     0  god_view.log
+     8  nos3-blackboard.log
+     2  nos3-cam.log
+    46  nos3-css.log
+    52  nos3-eps.log
+    46  nos3-fss.log
+    36  nos3-gps.log
+    40  nos3-imu.log
+    32  nos3-mag.log
+     4  nos3-radio.log
+    29  nos3-rw0.log
+    29  nos3-rw1.log
+    29  nos3-rw2.log
+     0  nos3-sample.log
+     2  nos3-startrk.log
+   132  nos3-thruster.log
+     0  nos3-torquer.log
+    16  nos3-truth42.log
+     0  tlm_hk_decoded.log
+
+=== unique signatures (top 40 by count) ===
+     10 OS_GenericSymbolLookup_Impl():N:Error: LC_AppData: ./core-cpuN: undefined symbol: LC_AppData
+     10 OS_GenericSymbolLookup_Impl():N:Error: LC_AppData: ./cf/to.so: undefined symbol: LC_AppData
+     10 OS_GenericSymbolLookup_Impl():N:Error: LC_AppData: ./cf/to_lab.so: undefined symbol: LC_AppData
+     10 OS_GenericSymbolLookup_Impl():N:Error: LC_AppData: ./cf/sch.so: undefined symbol: LC_AppData
+     10 OS_GenericSymbolLookup_Impl():N:Error: LC_AppData: ./cf/io_lib.so: undefined symbol: LC_AppData
+     10 OS_GenericSymbolLookup_Impl():N:Error: LC_AppData: ./cf/hwlib.so: undefined symbol: LC_AppData
+     10 OS_GenericSymbolLookup_Impl():N:Error: LC_AppData: ./cf/hs.so: undefined symbol: LC_AppData
+     10 OS_GenericSymbolLookup_Impl():N:Error: LC_AppData: ./cf/hk.so: undefined symbol: LC_AppData
+     10 OS_GenericSymbolLookup_Impl():N:Error: LC_AppData: ./cf/fm.so: undefined symbol: LC_AppData
+     10 OS_GenericSymbolLookup_Impl():N:Error: LC_AppData: ./cf/ds.so: undefined symbol: LC_AppData
+     10 OS_GenericSymbolLookup_Impl():N:Error: LC_AppData: ./cf/cs.so: undefined symbol: LC_AppData
+     10 OS_GenericSymbolLookup_Impl():N:Error: LC_AppData: ./cf/cryptolib.so: undefined symbol: LC_AppData
+     10 OS_GenericSymbolLookup_Impl():N:Error: LC_AppData: ./cf/ci.so: undefined symbol: LC_AppData
+     10 OS_GenericSymbolLookup_Impl():N:Error: LC_AppData: ./cf/ci_lab.so: undefined symbol: LC_AppData
+     10 OS_GenericSymbolLookup_Impl():N:Error: LC_AppData: ./cf/cf.so: undefined symbol: LC_AppData
+      6 EVS PortN  N/N/CFE_SB N: No subscribers for MsgId NxN,sender CFE_ES
+      3 EVS PortN  N/N/SBN N: unable to connect to peer (PeerData=NxNfNbNfcN)
+      3 EVS PortN  N/N/SBN N: unable to connect to peer (PeerData=NxNcNacdNfcN)
+      3 EVS PortN  N/N/LC N: AP failed while passive: AP = N, FailCount = N, RTS = N
+      2 OS_GenericSymbolLookup_Impl():N:Error: SC_OperData: ./core-cpuN: undefined symbol: SC_OperData
+      2 OS_GenericSymbolLookup_Impl():N:Error: SC_OperData: ./cf/to.so: undefined symbol: SC_OperData
+      2 OS_GenericSymbolLookup_Impl():N:Error: SC_OperData: ./cf/to_lab.so: undefined symbol: SC_OperData
+      2 OS_GenericSymbolLookup_Impl():N:Error: SC_OperData: ./cf/sch.so: undefined symbol: SC_OperData
+      2 OS_GenericSymbolLookup_Impl():N:Error: SC_OperData: ./cf/lc.so: undefined symbol: SC_OperData
+      2 OS_GenericSymbolLookup_Impl():N:Error: SC_OperData: ./cf/io_lib.so: undefined symbol: SC_OperData
+      2 OS_GenericSymbolLookup_Impl():N:Error: SC_OperData: ./cf/hwlib.so: undefined symbol: SC_OperData
+      2 OS_GenericSymbolLookup_Impl():N:Error: SC_OperData: ./cf/hs.so: undefined symbol: SC_OperData
+      2 OS_GenericSymbolLookup_Impl():N:Error: SC_OperData: ./cf/hk.so: undefined symbol: SC_OperData
+      2 OS_GenericSymbolLookup_Impl():N:Error: SC_OperData: ./cf/fm.so: undefined symbol: SC_OperData
+      2 OS_GenericSymbolLookup_Impl():N:Error: SC_OperData: ./cf/ds.so: undefined symbol: SC_OperData
+      2 OS_GenericSymbolLookup_Impl():N:Error: SC_OperData: ./cf/cs.so: undefined symbol: SC_OperData
+      2 OS_GenericSymbolLookup_Impl():N:Error: SC_OperData: ./cf/cryptolib.so: undefined symbol: SC_OperData
+      2 OS_GenericSymbolLookup_Impl():N:Error: SC_OperData: ./cf/ci.so: undefined symbol: SC_OperData
+      2 OS_GenericSymbolLookup_Impl():N:Error: SC_OperData: ./cf/ci_lab.so: undefined symbol: SC_OperData
+      2 OS_GenericSymbolLookup_Impl():N:Error: SC_OperData: ./cf/cf.so: undefined symbol: SC_OperData
+      2 OS_GenericSymbolLookup_Impl():N:Error: SBN_TCP_Ops: ./core-cpuN: undefined symbol: SBN_TCP_Ops
+      2 OS_GenericSymbolLookup_Impl():N:Error: SBN_TCP_Ops: ./cf/to.so: undefined symbol: SBN_TCP_Ops
+      2 OS_GenericSymbolLookup_Impl():N:Error: SBN_TCP_Ops: ./cf/to_lab.so: undefined symbol: SBN_TCP_Ops
+      2 OS_GenericSymbolLookup_Impl():N:Error: SBN_TCP_Ops: ./cf/sc.so: undefined symbol: SBN_TCP_Ops
+      2 OS_GenericSymbolLookup_Impl():N:Error: SBN_TCP_Ops: ./cf/sch.so: undefined symbol: SBN_TCP_Ops
